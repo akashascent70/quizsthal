@@ -4,11 +4,11 @@ function renderRoadmapShell({ courseId, jsonPath, badge, title, subtitle }) {
       <section class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-4">
         <div class="flex flex-wrap items-start justify-between gap-4">
           <div class="max-w-2xl">
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold mb-2">${badge}</span>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#F0FDFA] text-[#0F766E] text-xs font-bold mb-2">${badge}</span>
             <h1 id="rm-course-title" class="text-2xl sm:text-3xl font-extrabold text-slate-900">${title}</h1>
             <p id="rm-course-subtitle" class="text-sm text-slate-600 mt-1">${subtitle}</p>
           </div>
-          <button id="rm-resume-btn" type="button" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shrink-0">Resume Learning →</button>
+          <button id="rm-resume-btn" type="button" class="px-4 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-semibold shrink-0">Resume Learning →</button>
         </div>
 
         <div class="space-y-1.5">
@@ -74,7 +74,7 @@ export function getLearningPages(siteUrl) {
     </section>
 
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <article class="bg-white rounded-2xl border-2 border-indigo-200 p-6 shadow-xs flex flex-col justify-between gap-4">
+      <article class="bg-white rounded-2xl border-2 border-[#99F6E4] p-6 shadow-xs flex flex-col justify-between gap-4">
         <div>
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-xs font-bold mb-2">Flagship • 30 Days</span>
           <h2 class="text-xl font-extrabold text-slate-900">30 Days Computer Challenge</h2>
@@ -82,7 +82,7 @@ export function getLearningPages(siteUrl) {
             Week 1 Fundamentals → Week 2 Windows &amp; Files → Week 3 Internet &amp; Safety → Week 4 MS Office Intro &amp; Final Exam. Anti-cheat sequential unlock ke saath.
           </p>
         </div>
-        <a href="./30-days-challenge/" class="inline-flex justify-center py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Open 30-Day Challenge Roadmap →</a>
+        <a href="./30-days-challenge/" class="inline-flex justify-center py-2.5 px-4 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Open 30-Day Challenge Roadmap →</a>
       </article>
 
       <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between gap-4">
@@ -104,7 +104,7 @@ export function getLearningPages(siteUrl) {
             In-depth &amp; practical: Resume/Letters/Mail Merge (Word), SUM/AVERAGE/IF/VLOOKUP/Pivot Tables/Marksheet (Excel), aur Presentation Design (PowerPoint).
           </p>
         </div>
-        <a href="./ms-office/" class="inline-flex justify-center py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Open MS Office Roadmap →</a>
+        <a href="./ms-office/" class="inline-flex justify-center py-2.5 px-4 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Open MS Office Roadmap →</a>
       </article>
 
       <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between gap-4">

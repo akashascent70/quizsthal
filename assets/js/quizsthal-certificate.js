@@ -9,32 +9,32 @@
       heading: 'CERTIFICATE OF CHALLENGE COMPLETION',
       subheading: '30 DAYS COMPUTER CHALLENGE',
       accentHex: '#172B4D',
-      accentRgb: [79, 70, 229],
-      goldRgb: [217, 119, 6],
+      accentRgb: [23, 43, 77],
+      goldRgb: [140, 29, 64],
       badgeText: '30-DAY STREAK & FINAL EXAM VERIFIED',
     },
     computer_basics: {
       heading: 'CERTIFICATE OF COURSE COMPLETION',
       subheading: 'COMPUTER BASICS: ZERO TO HERO',
-      accentHex: '#0f766e',
+      accentHex: '#0F766E',
       accentRgb: [15, 118, 110],
-      goldRgb: [217, 119, 6],
+      goldRgb: [140, 29, 64],
       badgeText: '7-MODULE FOUNDATION COURSE',
     },
     ms_office: {
       heading: 'CERTIFICATE OF COURSE COMPLETION',
       subheading: 'COMPLETE MS OFFICE COURSE',
-      accentHex: '#1d4ed8',
-      accentRgb: [29, 78, 216],
-      goldRgb: [217, 119, 6],
+      accentHex: '#172B4D',
+      accentRgb: [23, 43, 77],
+      goldRgb: [140, 29, 64],
       badgeText: 'MS WORD • MS EXCEL • MS POWERPOINT',
     },
     course_assessment: {
       heading: 'CERTIFICATE OF ACHIEVEMENT',
       subheading: 'ONLINE SKILL ASSESSMENT',
-      accentHex: '#4338ca',
-      accentRgb: [67, 56, 202],
-      goldRgb: [217, 119, 6],
+      accentHex: '#172B4D',
+      accentRgb: [23, 43, 77],
+      goldRgb: [140, 29, 64],
       badgeText: 'VERIFIED SKILL ASSESSMENT',
     },
   };
@@ -81,7 +81,7 @@
     modal.className = 'hidden fixed inset-0 z-50 bg-slate-900/65 flex items-center justify-center p-4 overflow-y-auto';
     modal.innerHTML = `
       <div class="bg-white rounded-2xl max-w-4xl w-full p-5 sm:p-6 shadow-2xl my-auto">
-        <div id="qs-cert-sheet" class="relative border-4 border-double border-indigo-700 rounded-xl p-6 sm:p-8 bg-white text-slate-900">
+        <div id="qs-cert-sheet" class="relative border-4 border-double border-[#172B4D] rounded-xl p-6 sm:p-8 bg-white text-[#172033]">
           <div class="flex flex-wrap items-center justify-between gap-4 border-b border-[#E4E9F0] pb-4 mb-5">
             <div class="flex items-center gap-3">
               <img src="${Shell.resolveAssetUrl('assets/img/quizsthal-logo.svg')}" alt="QuizSthal" width="180" height="38" class="h-9 w-auto" />
@@ -93,10 +93,10 @@
           </div>
 
           <div class="text-center space-y-2 py-2">
-            <div id="qs-cert-heading" class="text-xs font-extrabold tracking-[0.22em] uppercase text-[#0F766E]">CERTIFICATE OF COURSE COMPLETION</div>
-            <h2 id="qs-cert-subheading" class="text-2xl sm:text-3xl font-extrabold text-slate-900">Course Title</h2>
-            <p class="text-sm text-slate-600 pt-2">This is proudly presented to</p>
-            <div id="qs-cert-student" class="text-2xl sm:text-3xl font-extrabold text-[#0F766E] border-b-2 border-amber-400 inline-block px-8 pb-1">Student Name</div>
+            <div id="qs-cert-heading" class="text-xs font-extrabold tracking-[0.22em] uppercase text-[#8C1D40]">CERTIFICATE OF COURSE COMPLETION</div>
+            <h2 id="qs-cert-subheading" class="font-display text-2xl sm:text-3xl font-bold text-[#172B4D]">Course Title</h2>
+            <p class="text-sm text-[#667085] pt-2">This is proudly presented to</p>
+            <div id="qs-cert-student" class="font-calligraphy text-4xl sm:text-5xl text-[#0F766E] border-b-2 border-[#8C1D40]/50 inline-block px-8 pb-1">Student Name</div>
             <p id="qs-cert-course-line" class="text-sm text-slate-600 max-w-2xl mx-auto pt-2">
               for successfully completing all required modules, practical exercises, and the final assessment.
             </p>

@@ -1,0 +1,14 @@
+QuizSthal Web Fonts — Verified Open-Source Commercial-Friendly Licenses
+
+1. Great Vibes (great-vibes-latin-400.woff2)
+   Source: @fontsource/great-vibes (Google Fonts / TypeSETit)
+   License: SIL Open Font License, Version 1.1 (OFL-1.1)
+   Usage: Selective calligraphic headings, decorative accents, and certificate lettering.
+
+2. Playfair Display (playfair-display-latin-700.woff2)
+   Source: @fontsource/playfair-display (Google Fonts / Claus Eggers Sørensen)
+   License: SIL Open Font License, Version 1.1 (OFL-1.1)
+   Usage: Editorial display headings and certificate titles.
+
+3. Body / UI / Devanagari Stack
+   System sans-serif + Noto Sans Devanagari / Nirmala UI / Mangal fallbacks for crisp English & Hindi legibility with zero network font bloat.

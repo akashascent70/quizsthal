@@ -107,7 +107,7 @@
         } else if (status === 'current') {
           cardCls = 'border-indigo-500 bg-[#F0FDFA]/70 text-slate-900 ring-2 ring-indigo-200';
           badgeHtml = '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#172B4D] text-white">In Progress</span>';
-          dotCls = 'bg-[#172B4D] border-2 border-indigo-600 text-white';
+          dotCls = 'bg-[#172B4D] border-2 border-[#172B4D] text-white';
         } else if (status === 'locked') {
           cardCls = 'border-dashed border-[#E4E9F0] bg-slate-50 text-slate-400 cursor-not-allowed';
           badgeHtml = '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-200 text-slate-600">Locked</span>';
@@ -115,7 +115,7 @@
         }
 
         if (isSelected && status !== 'locked') {
-          cardCls += ' shadow-sm border-indigo-600';
+          cardCls += ' shadow-sm border-[#172B4D]';
         }
 
         const iconText = status === 'completed' ? '✓' : (lesson.dayNumber ? `D${lesson.dayNumber}` : `${lIdx + 1}`);
@@ -163,7 +163,7 @@
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-200">
-              ${visual.rows.map((row) => `<tr>${row.map((cell, ci) => `<td class="py-2 pr-3 ${ci === 0 ? 'font-mono font-bold text-indigo-800' : 'text-slate-700'}">${Shell.escapeHtml(cell)}</td>`).join('')}</tr>`).join('')}
+              ${visual.rows.map((row) => `<tr>${row.map((cell, ci) => `<td class="py-2 pr-3 ${ci === 0 ? 'font-mono font-bold text-[#172B4D]' : 'text-slate-700'}">${Shell.escapeHtml(cell)}</td>`).join('')}</tr>`).join('')}
             </tbody>
           </table>
         </div>
@@ -224,7 +224,7 @@
     return `
       <div class="rounded-2xl border border-slate-300 bg-slate-50 p-4 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <h3 class="text-xs font-extrabold uppercase tracking-wider text-indigo-800">Interactive HTML Live Editor &amp; Preview</h3>
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-[#172B4D]">Interactive HTML Live Editor &amp; Preview</h3>
           <button id="rm-run-html-btn" type="button" class="px-3.5 py-1.5 rounded-lg bg-[#172B4D] hover:bg-[#243B5A] text-white text-xs font-bold">Run Code ▶</button>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -328,7 +328,7 @@
 
         ${(safeNotesUrl || safePracticeFileUrl) ? `
         <div class="flex flex-wrap gap-2">
-          ${safeNotesUrl ? `<a href="${Shell.escapeHtml(safeNotesUrl)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl border border-[#99F6E4] bg-[#F0FDFA] text-indigo-800 text-xs font-bold hover:bg-indigo-100">Download Lesson Notes (PDF) ↗</a>` : ''}
+          ${safeNotesUrl ? `<a href="${Shell.escapeHtml(safeNotesUrl)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl border border-[#99F6E4] bg-[#F0FDFA] text-[#172B4D] text-xs font-bold hover:bg-indigo-100">Download Lesson Notes (PDF) ↗</a>` : ''}
           ${safePracticeFileUrl ? `<a href="${Shell.escapeHtml(safePracticeFileUrl)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl border border-teal-200 bg-teal-50 text-teal-800 text-xs font-bold hover:bg-teal-100">Download Practice File ↗</a>` : ''}
         </div>` : ''}
 
@@ -340,7 +340,7 @@
             <label class="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#99F6E4] cursor-pointer">
               <input id="rm-practical-check" type="checkbox" ${isCompleted ? 'checked' : ''} class="mt-0.5 w-4 h-4 text-[#0F766E] rounded border-slate-300" />
               <span class="text-xs sm:text-sm text-slate-800">
-                <strong class="block text-indigo-800">Practice Task:</strong>
+                <strong class="block text-[#172B4D]">Practice Task:</strong>
                 ${Shell.escapeHtml(target.miniTask)}
               </span>
             </label>
@@ -365,7 +365,7 @@
           <div id="rm-practice-feedback" class="hidden text-xs sm:text-sm font-semibold rounded-xl p-3"></div>
 
           <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
-            ${target.quizId ? `<a href="${Shell.resolveAssetUrl(`quiz/?quiz=${encodeURIComponent(target.quizId)}`)}" class="px-4 py-2.5 rounded-xl border border-indigo-300 bg-white text-[#0F766E] hover:bg-[#F0FDFA] text-xs sm:text-sm font-semibold">Launch Assessment Quiz →</a>` : '<span></span>'}
+            ${target.quizId ? `<a href="${Shell.resolveAssetUrl(`quiz/?quiz=${encodeURIComponent(target.quizId)}`)}" class="px-4 py-2.5 rounded-xl border border-[#0F766E] bg-white text-[#0F766E] hover:bg-[#F0FDFA] text-xs sm:text-sm font-semibold">Launch Assessment Quiz →</a>` : '<span></span>'}
             <button id="rm-mark-complete-btn" type="button" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-semibold shadow-sm">
               ${isCompleted ? 'Completed ✓ (Re-verify)' : 'Check Answers & Mark Lesson Complete'}
             </button>

@@ -25,93 +25,98 @@ export function getPublicPages(siteUrl) {
         ],
       },
       contentHtml: `
-    <section class="bg-gradient-to-br from-indigo-700 via-indigo-600 to-teal-700 rounded-3xl p-6 sm:p-10 text-white shadow-sm mb-8">
+    <section class="bg-gradient-to-br from-[#172B4D] via-[#243B5A] to-[#0F766E] rounded-2xl p-6 sm:p-10 text-white shadow-sm mb-8 border border-[#243B5A]">
       <div class="max-w-3xl space-y-4">
-        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-amber-200 text-xs font-bold uppercase tracking-wider">100% Free • Fast &amp; Lightweight • Hindi &amp; English</span>
-        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">QuizSthal — Learn. Practice. Achieve.</h1>
-        <p class="text-indigo-100 text-sm sm:text-base leading-relaxed">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-teal-100 text-xs font-bold uppercase tracking-wider">100% Free • Fast &amp; Lightweight • Hindi &amp; English</span>
+        <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-tight text-white">
+          QuizSthal — Learn. Practice. <span class="font-calligraphy text-teal-200 font-normal text-4xl sm:text-6xl tracking-normal inline-block">Achieve.</span>
+        </h1>
+        <p class="text-slate-100 text-sm sm:text-base leading-relaxed">
           Master essential computer skills, MS Office, and vocational assessments through clean step-by-step roadmaps, a structured 30 Days Computer Challenge, timed Student Quizzes, and downloadable QR-verified PDF certificates.
         </p>
         <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a href="./learn/" class="px-5 py-3 rounded-xl bg-white text-indigo-800 hover:bg-indigo-50 font-extrabold text-sm shadow-xs">Explore Learning Paths →</a>
-          <a href="./quiz/" class="px-5 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-extrabold text-sm shadow-xs">Start Student Quiz →</a>
-          <a href="./auth/?mode=register" class="px-4 py-3 rounded-xl border border-white/30 hover:bg-white/10 text-white font-semibold text-sm">Free Student Registration</a>
+          <a href="./learn/" class="px-5 py-3 rounded-xl bg-white text-[#172B4D] hover:bg-[#F7F9FC] font-bold text-sm shadow-xs transition-colors">Explore Learning Paths →</a>
+          <a href="./quiz/" class="px-5 py-3 rounded-xl bg-[#0F766E] hover:bg-[#0D635C] border border-teal-400/30 text-white font-bold text-sm shadow-xs transition-colors">Start Student Quiz →</a>
+          <a href="./auth/?mode=register" class="px-4 py-3 rounded-xl border border-white/30 hover:bg-white/10 text-white font-semibold text-sm transition-colors">Free Student Registration</a>
         </div>
       </div>
     </section>
 
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between gap-4">
+      <article class="qs-card p-6 flex flex-col justify-between gap-4">
         <div>
-          <span class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold mb-2">Primary Section 1</span>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-2">Student Quiz</h2>
-          <p class="text-sm text-slate-600 leading-relaxed">
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#F7F9FC] border border-[#E4E9F0] text-[#172B4D] text-xs font-bold mb-2">Primary Section 1</span>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-[#172B4D] mb-2">Student Quiz</h2>
+          <p class="text-sm text-[#667085] leading-relaxed">
             Practice IT Skills, Soft Skills, Tailoring, Computer Fundamentals Mock Tests, and Course Final Assessments with live timer, question palette, mark-for-review, auto-resume, server-side scoring, and instant review.
           </p>
         </div>
         <div class="flex flex-wrap gap-2 pt-2">
-          <a href="./quiz/?quiz=it" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-indigo-50 text-xs font-semibold text-slate-800">IT Skills Quiz</a>
-          <a href="./quiz/?quiz=soft" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-indigo-50 text-xs font-semibold text-slate-800">Soft Skills Quiz</a>
-          <a href="./quiz/?quiz=tailoring" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-indigo-50 text-xs font-semibold text-slate-800">Tailoring Quiz</a>
-          <a href="./quiz/" class="ml-auto px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Open Student Quiz →</a>
+          <a href="./quiz/?quiz=it" class="px-3 py-1.5 rounded-lg bg-[#F7F9FC] hover:bg-[#F0FDFA] border border-[#E4E9F0] text-xs font-semibold text-[#172033]">IT Skills Quiz</a>
+          <a href="./quiz/?quiz=soft" class="px-3 py-1.5 rounded-lg bg-[#F7F9FC] hover:bg-[#F0FDFA] border border-[#E4E9F0] text-xs font-semibold text-[#172033]">Soft Skills Quiz</a>
+          <a href="./quiz/?quiz=tailoring" class="px-3 py-1.5 rounded-lg bg-[#F7F9FC] hover:bg-[#F0FDFA] border border-[#E4E9F0] text-xs font-semibold text-[#172033]">Tailoring Quiz</a>
+          <a href="./quiz/" class="ml-auto px-4 py-2 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-xs font-bold">Open Student Quiz →</a>
         </div>
       </article>
 
-      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between gap-4">
+      <article class="qs-card p-6 flex flex-col justify-between gap-4">
         <div>
-          <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 text-xs font-bold mb-2">Primary Section 2</span>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-2">Learning Path</h2>
-          <p class="text-sm text-slate-600 leading-relaxed">
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#F0FDFA] border border-[#99F6E4] text-[#0F766E] text-xs font-bold mb-2">Primary Section 2</span>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-[#172B4D] mb-2">Learning Path</h2>
+          <p class="text-sm text-[#667085] leading-relaxed">
             Simple Hindi/Hinglish roadmap courses with real-life examples, shortcut tables, mini-tasks, practice checks, and verifiable completion certificates — built to load fast even on slow connections.
           </p>
         </div>
         <div class="flex flex-wrap gap-2 pt-2">
-          <a href="./learn/30-days-challenge/" class="px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-xs font-semibold text-amber-900">30 Days Challenge</a>
-          <a href="./learn/computer-basics/" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-teal-50 text-xs font-semibold text-slate-800">Computer Basics</a>
-          <a href="./learn/ms-office/" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-teal-50 text-xs font-semibold text-slate-800">MS Office</a>
-          <a href="./learn/" class="ml-auto px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold">Open Learning Path →</a>
+          <a href="./learn/30-days-challenge/" class="px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 border border-amber-200 text-xs font-semibold text-amber-900">30 Days Challenge</a>
+          <a href="./learn/computer-basics/" class="px-3 py-1.5 rounded-lg bg-[#F7F9FC] hover:bg-[#F0FDFA] border border-[#E4E9F0] text-xs font-semibold text-[#172033]">Computer Basics</a>
+          <a href="./learn/ms-office/" class="px-3 py-1.5 rounded-lg bg-[#F7F9FC] hover:bg-[#F0FDFA] border border-[#E4E9F0] text-xs font-semibold text-[#172033]">MS Office</a>
+          <a href="./learn/" class="ml-auto px-4 py-2 rounded-xl bg-[#0F766E] hover:bg-[#0D635C] text-white text-xs font-bold">Open Learning Path →</a>
         </div>
       </article>
     </section>
 
     <section class="mb-10">
-      <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-4">Featured Structured Roadmaps</h2>
+      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-[#172B4D]">Featured Structured Roadmaps</h2>
+        <span class="font-calligraphy text-2xl text-[#0F766E]">Zero to Hero</span>
+      </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        <article class="bg-white rounded-2xl border-2 border-indigo-200 p-5 shadow-xs flex flex-col justify-between">
+        <article class="qs-card border-2 border-[#0F766E]/30 p-5 flex flex-col justify-between">
           <div>
             <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-bold mb-2">Flagship Track • 30 Days</span>
-            <h3 class="text-lg font-extrabold text-slate-900 mb-1.5">30 Days Computer Challenge</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">Week-by-week guided challenge from zero computer basics to Windows, Internet safety, and MS Office with anti-cheat daily locks.</p>
+            <h3 class="text-lg font-bold text-[#172B4D] mb-1.5"><span class="font-calligraphy text-2xl text-[#0F766E] font-normal mr-1">30 Days</span> Computer Challenge</h3>
+            <p class="text-xs sm:text-sm text-[#667085] leading-relaxed mb-4">Week-by-week guided challenge from zero computer basics to Windows, Internet safety, and MS Office with anti-cheat daily locks.</p>
           </div>
-          <a href="./learn/30-days-challenge/" class="inline-flex justify-center py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Start Day 1 →</a>
+          <a href="./learn/30-days-challenge/" class="inline-flex justify-center py-2.5 px-4 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-xs font-bold">Start Day 1 →</a>
         </article>
 
-        <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs flex flex-col justify-between">
+        <article class="qs-card p-5 flex flex-col justify-between">
           <div>
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 text-[11px] font-bold mb-2">7 Modules • Foundation</span>
-            <h3 class="text-lg font-extrabold text-slate-900 mb-1.5">Computer Basics: Zero to Hero</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">Hardware, OS, Files &amp; ZIP, Typing &amp; Shortcuts, Internet Safety, Printing, Troubleshooting, and Final Certification.</p>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#F0FDFA] text-[#0F766E] text-[11px] font-bold mb-2">7 Modules • Foundation</span>
+            <h3 class="text-lg font-bold text-[#172B4D] mb-1.5">Computer Basics: Zero to Hero</h3>
+            <p class="text-xs sm:text-sm text-[#667085] leading-relaxed mb-4">Hardware, OS, Files &amp; ZIP, Typing &amp; Shortcuts, Internet Safety, Printing, Troubleshooting, and Final Certification.</p>
           </div>
-          <a href="./learn/computer-basics/" class="inline-flex justify-center py-2.5 px-4 rounded-xl border border-indigo-200 text-indigo-700 hover:bg-indigo-50 text-xs font-bold">View 7-Module Roadmap →</a>
+          <a href="./learn/computer-basics/" class="inline-flex justify-center py-2.5 px-4 rounded-xl border border-[#E4E9F0] text-[#172B4D] hover:bg-[#F7F9FC] text-xs font-bold">View 7-Module Roadmap →</a>
         </article>
 
-        <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs flex flex-col justify-between">
+        <article class="qs-card p-5 flex flex-col justify-between">
           <div>
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-800 text-[11px] font-bold mb-2">Word • Excel • PowerPoint</span>
-            <h3 class="text-lg font-extrabold text-slate-900 mb-1.5">Complete MS Office Course</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">Resume, Official Letters, Mail Merge, Excel SUM/IF/VLOOKUP/Pivot Tables, Marksheet &amp; Expense projects, and PowerPoint.</p>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#F7F9FC] border border-[#E4E9F0] text-[#172B4D] text-[11px] font-bold mb-2">Word • Excel • PowerPoint</span>
+            <h3 class="text-lg font-bold text-[#172B4D] mb-1.5">Complete MS Office Course</h3>
+            <p class="text-xs sm:text-sm text-[#667085] leading-relaxed mb-4">Resume, Official Letters, Mail Merge, Excel SUM/IF/VLOOKUP/Pivot Tables, Marksheet &amp; Expense projects, and PowerPoint.</p>
           </div>
-          <a href="./learn/ms-office/" class="inline-flex justify-center py-2.5 px-4 rounded-xl border border-indigo-200 text-indigo-700 hover:bg-indigo-50 text-xs font-bold">Open MS Office Path →</a>
+          <a href="./learn/ms-office/" class="inline-flex justify-center py-2.5 px-4 rounded-xl border border-[#E4E9F0] text-[#172B4D] hover:bg-[#F7F9FC] text-xs font-bold">Open MS Office Path →</a>
         </article>
       </div>
     </section>
 
-    <section class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-wrap items-center justify-between gap-4">
+    <section class="qs-card p-6 flex flex-wrap items-center justify-between gap-4">
       <div>
-        <h2 class="text-lg font-extrabold text-slate-900">Verify a QuizSthal Certificate</h2>
-        <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Scan the certificate QR code or enter any Certificate ID (e.g. QS-2026-000101) to check authenticity instantly.</p>
+        <h2 class="font-display text-lg font-bold text-[#172B4D]">Verify a QuizSthal Certificate</h2>
+        <p class="text-xs sm:text-sm text-[#667085] mt-0.5">Scan the certificate QR code or enter any Certificate ID (e.g. QS-2026-000101) to check authenticity instantly.</p>
       </div>
-      <a href="./verify/" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold">Verify Certificate →</a>
+      <a href="./verify/" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-semibold">Verify Certificate →</a>
     </section>`,
     },
     {
@@ -129,7 +134,7 @@ export function getPublicPages(siteUrl) {
         Designed to run smoothly even on low-end computers and slower mobile networks, QuizSthal avoids heavy videos and clutter — focusing instead on step-by-step roadmaps, memorable real-life examples, hands-on mini-tasks, and verifiable skill completion certificates.
       </p>
       <div class="pt-2 flex flex-wrap gap-3">
-        <a href="../learn/" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-semibold">Explore Learning Paths</a>
+        <a href="../learn/" class="px-4 py-2 rounded-xl bg-[#172B4D] text-white text-sm font-semibold">Explore Learning Paths</a>
         <a href="../quiz/" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Take Student Quiz</a>
       </div>
     </section>`,
@@ -146,11 +151,11 @@ export function getPublicPages(siteUrl) {
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-sm">
         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
           <div class="font-bold text-slate-900 mb-1">Student &amp; Platform Support</div>
-          <p class="text-slate-600 text-xs">Email: <a href="mailto:akashascent70@gmail.com" class="text-indigo-600 font-semibold hover:underline">akashascent70@gmail.com</a></p>
+          <p class="text-slate-600 text-xs">Email: <a href="mailto:akashascent70@gmail.com" class="text-[#0F766E] font-semibold hover:underline">akashascent70@gmail.com</a></p>
         </div>
         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
           <div class="font-bold text-slate-900 mb-1">Certificate Verification</div>
-          <p class="text-slate-600 text-xs">Use the <a href="../verify/" class="text-indigo-600 font-semibold hover:underline">Public Verification Registry</a> with any QS Certificate ID.</p>
+          <p class="text-slate-600 text-xs">Use the <a href="../verify/" class="text-[#0F766E] font-semibold hover:underline">Public Verification Registry</a> with any QS Certificate ID.</p>
         </div>
       </div>
     </section>`,
@@ -194,11 +199,11 @@ export function getPublicPages(siteUrl) {
       activeNav: 'quiz',
       contentHtml: `
     <section class="max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-4">
-      <span class="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">Student Quiz Category</span>
+      <span class="inline-block px-3 py-1 rounded-full bg-[#F0FDFA] text-[#0F766E] text-xs font-bold">Student Quiz Category</span>
       <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">IT Skills &amp; Computer Knowledge Quiz</h1>
       <p class="text-sm text-slate-600">Covers Computer Fundamentals, Keyboard Shortcuts, MS Office, Hardware &amp; Software, and Internet &amp; Email in simple Hindi &amp; English.</p>
       <div class="flex flex-wrap gap-3 pt-2">
-        <a href="../quiz/?quiz=it" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Launch IT Skills Quiz →</a>
+        <a href="../quiz/?quiz=it" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Launch IT Skills Quiz →</a>
         <a href="../learn/computer-basics/" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Study Computer Basics Roadmap</a>
       </div>
     </section>`,
@@ -215,7 +220,7 @@ export function getPublicPages(siteUrl) {
       <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Soft Skills &amp; Workplace Readiness Quiz</h1>
       <p class="text-sm text-slate-600">Test your communication basics, active listening, teamwork, time management, and interview skills in bilingual Hindi &amp; English.</p>
       <div class="flex flex-wrap gap-3 pt-2">
-        <a href="../quiz/?quiz=soft" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Launch Soft Skills Quiz →</a>
+        <a href="../quiz/?quiz=soft" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Launch Soft Skills Quiz →</a>
         <a href="../learn/other-courses/" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Open Soft Skills Study Notes</a>
       </div>
     </section>`,
@@ -232,7 +237,7 @@ export function getPublicPages(siteUrl) {
       <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Tailoring &amp; Garment Craft Quiz</h1>
       <p class="text-sm text-slate-600">Covers inch tape measurements, tailor's chalk, sewing machine operation, stitches, fabric patterns, and workshop safety.</p>
       <div class="flex flex-wrap gap-3 pt-2">
-        <a href="../quiz/?quiz=tailoring" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Launch Tailoring Quiz →</a>
+        <a href="../quiz/?quiz=tailoring" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Launch Tailoring Quiz →</a>
         <a href="../learn/other-courses/" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Open Tailoring Study Notes</a>
       </div>
     </section>`,
@@ -246,7 +251,7 @@ export function getPublicPages(siteUrl) {
       contentHtml: `
     <section class="max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-5">
       <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Computer Fundamentals Quick Study Guide</h1>
-      <p class="text-sm text-slate-600">Prefer interactive step-by-step roadmaps with practical examples and quizzes? Open <a href="../learn/computer-basics/" class="text-indigo-600 font-bold hover:underline">Computer Basics: Zero to Hero →</a></p>
+      <p class="text-sm text-slate-600">Prefer interactive step-by-step roadmaps with practical examples and quizzes? Open <a href="../learn/computer-basics/" class="text-[#0F766E] font-bold hover:underline">Computer Basics: Zero to Hero →</a></p>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
           <h2 class="font-bold text-slate-900">Memory Units</h2>
@@ -257,7 +262,7 @@ export function getPublicPages(siteUrl) {
           <p>Ctrl+C/V/X (Copy/Paste/Cut) • Ctrl+Z/Y (Undo/Redo) • Ctrl+S (Save) • F2 (Rename) • F5 (Refresh / Slide Show)</p>
         </div>
       </div>
-      <a href="../learn/" class="inline-flex px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-sm font-bold">Explore All Learning Paths →</a>
+      <a href="../learn/" class="inline-flex px-5 py-2.5 rounded-xl bg-[#172B4D] text-white text-sm font-bold">Explore All Learning Paths →</a>
     </section>`,
     },
     {
@@ -268,11 +273,11 @@ export function getPublicPages(siteUrl) {
       robots: 'noindex, follow',
       contentHtml: `
     <section class="max-w-lg mx-auto bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-xs space-y-4 my-8">
-      <span class="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">Error 404</span>
+      <span class="inline-block px-3 py-1 rounded-full bg-[#F0FDFA] text-[#0F766E] text-xs font-bold">Error 404</span>
       <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Page Not Found</h1>
       <p class="text-sm text-slate-600">Sorry, the page you requested does not exist on QuizSthal. Use the links below to get back on track.</p>
       <div class="flex flex-wrap justify-center gap-2 pt-2">
-        <a href="/" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-semibold">QuizSthal Home</a>
+        <a href="/" class="px-4 py-2 rounded-xl bg-[#172B4D] text-white text-sm font-semibold">QuizSthal Home</a>
         <a href="/quiz/" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Student Quiz</a>
         <a href="/learn/" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Learning Path</a>
       </div>

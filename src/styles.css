@@ -19,11 +19,28 @@
 @source "../study-guide/index.html";
 @source "../assets/js/*.js";
 
+@font-face {
+  font-family: 'Great Vibes';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/great-vibes-latin-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/playfair-display-latin-700.woff2') format('woff2');
+}
+
 :root {
   --qs-navy: #172B4D;
   --qs-navy-2: #243B5A;
   --qs-teal: #0F766E;
   --qs-teal-hover: #0D635C;
+  --qs-maroon: #8C1D40;
   --qs-bg: #F7F9FC;
   --qs-surface: #FFFFFF;
   --qs-text: #172033;
@@ -62,6 +79,16 @@
     outline: 2px solid var(--qs-teal);
     outline-offset: 2px;
   }
+}
+
+.font-calligraphy {
+  font-family: 'Great Vibes', 'Brush Script MT', cursive;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
 }
 
 .qs-card {

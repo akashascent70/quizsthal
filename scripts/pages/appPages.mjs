@@ -16,14 +16,14 @@ export function getAppPages() {
           <p id="quiz-resume-meta" class="text-xs text-slate-700 mt-0.5"></p>
         </div>
         <div class="flex gap-2">
-          <button id="quiz-resume-btn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs sm:text-sm font-semibold">Resume Quiz</button>
+          <button id="quiz-resume-btn" type="button" class="px-4 py-2 rounded-xl bg-[#172B4D] text-white text-xs sm:text-sm font-semibold">Resume Quiz</button>
           <button id="quiz-discard-btn" type="button" class="px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs font-semibold">Discard</button>
         </div>
       </div>
 
       <section class="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <span class="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold mb-2">Student Quiz</span>
+          <span class="inline-block px-3 py-1 rounded-full bg-[#F0FDFA] text-[#0F766E] text-xs font-bold mb-2">Student Quiz</span>
           <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Practice Tests &amp; Skill Assessments</h1>
           <p class="text-sm text-slate-600 mt-1">Select a quiz below. Progress auto-saves on every answer and scores are verified cleanly.</p>
         </div>
@@ -39,9 +39,9 @@ export function getAppPages() {
     </div>
 
     <section id="quiz-view-instructions" class="hidden max-w-2xl mx-auto bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-5">
-      <button id="inst-back-btn" type="button" class="text-xs font-semibold text-indigo-600 hover:underline">← Back to All Quizzes</button>
+      <button id="inst-back-btn" type="button" class="text-xs font-semibold text-[#0F766E] hover:underline">← Back to All Quizzes</button>
       <div>
-        <span id="inst-quiz-category" class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold mb-2">Quiz</span>
+        <span id="inst-quiz-category" class="inline-block px-2.5 py-0.5 rounded-full bg-[#F0FDFA] text-[#0F766E] text-xs font-bold mb-2">Quiz</span>
         <h2 id="inst-quiz-title" class="text-2xl font-extrabold text-slate-900">Quiz Instructions</h2>
         <p id="inst-quiz-desc" class="text-sm text-slate-600 mt-1"></p>
       </div>
@@ -61,13 +61,13 @@ export function getAppPages() {
         </div>
       </div>
 
-      <div id="inst-signedin-info" class="hidden rounded-xl bg-indigo-50 border border-indigo-200 p-3.5 text-xs sm:text-sm text-indigo-900">
+      <div id="inst-signedin-info" class="hidden rounded-xl bg-[#F0FDFA] border border-[#99F6E4] p-3.5 text-xs sm:text-sm text-indigo-900">
         Taking quiz as: <strong id="inst-signedin-name">Student</strong>
       </div>
 
       <form id="inst-start-form" class="space-y-4">
         <div id="inst-guest-fields" class="space-y-3">
-          <p class="text-xs text-slate-500">Enter your details below (or <a href="../auth/" class="text-indigo-600 font-semibold hover:underline">Login to your account</a>):</p>
+          <p class="text-xs text-slate-500">Enter your details below (or <a href="../auth/" class="text-[#0F766E] font-semibold hover:underline">Login to your account</a>):</p>
           <div>
             <label for="inst-reg-name" class="block text-xs font-bold text-slate-700 mb-1">Full Name <span class="text-rose-500">*</span></label>
             <input id="inst-reg-name" type="text" required placeholder="e.g. Rahul Kumar" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
@@ -83,7 +83,7 @@ export function getAppPages() {
             </div>
           </div>
         </div>
-        <button id="inst-start-btn" type="submit" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 text-white font-bold text-sm">Start Quiz Now →</button>
+        <button id="inst-start-btn" type="submit" class="w-full py-3 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] disabled:bg-slate-300 text-white font-bold text-sm">Start Quiz Now →</button>
       </form>
     </section>
 
@@ -111,12 +111,12 @@ export function getAppPages() {
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-500 mb-2">
             <span id="live-progress-label">Question 1 of 10</span>
             <div class="flex items-center gap-2">
-              <span id="live-topic-badge" class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700">Topic</span>
+              <span id="live-topic-badge" class="px-2.5 py-0.5 rounded-full bg-[#F0FDFA] text-[#0F766E]">Topic</span>
               <button id="live-mark-btn" type="button" aria-pressed="false" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-200">Mark for Review</button>
             </div>
           </div>
           <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-5">
-            <div id="live-progress-bar" class="h-full bg-indigo-600 rounded-full" style="width: 5%"></div>
+            <div id="live-progress-bar" class="h-full bg-[#172B4D] rounded-full" style="width: 5%"></div>
           </div>
 
           <h3 id="live-question-prompt" class="text-lg font-bold text-slate-900 mb-5">Question...</h3>
@@ -125,14 +125,14 @@ export function getAppPages() {
           <div class="flex flex-wrap items-center justify-between gap-2 pt-4 border-t border-slate-100">
             <button id="live-prev-btn" type="button" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold disabled:opacity-40">← Previous</button>
             <button id="live-clear-btn" type="button" class="text-xs font-semibold text-slate-500 hover:text-slate-800">Clear Choice</button>
-            <button id="live-next-btn" type="button" class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold">Next →</button>
+            <button id="live-next-btn" type="button" class="px-5 py-2 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-semibold">Next →</button>
           </div>
         </div>
 
         <aside class="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-3">
           <div class="flex items-center justify-between">
             <h3 class="text-sm font-bold text-slate-800">Question Palette</h3>
-            <span id="live-palette-summary" class="text-xs font-semibold text-indigo-600">0/0</span>
+            <span id="live-palette-summary" class="text-xs font-semibold text-[#0F766E]">0/0</span>
           </div>
           <div id="live-palette-grid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-1.5 max-h-72 overflow-y-auto"></div>
         </aside>
@@ -145,13 +145,13 @@ export function getAppPages() {
         <h2 id="res-headline" class="text-2xl font-extrabold text-slate-900">Result Summary</h2>
         <p id="res-subline" class="text-xs sm:text-sm text-slate-500 mt-1 mb-5"></p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
-          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200"><div id="res-score" class="text-xl font-extrabold text-indigo-600">0/0</div><div class="text-xs text-slate-500">Score</div></div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200"><div id="res-score" class="text-xl font-extrabold text-[#0F766E]">0/0</div><div class="text-xs text-slate-500">Score</div></div>
           <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200"><div id="res-percent" class="text-xl font-extrabold text-slate-900">0%</div><div class="text-xs text-slate-500">Percentage</div></div>
           <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-100"><div id="res-correct" class="text-xl font-extrabold text-emerald-700">0</div><div class="text-xs text-emerald-700">Correct</div></div>
           <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-100"><div id="res-wrong" class="text-xl font-extrabold text-rose-700">0</div><div class="text-xs text-rose-700">Wrong</div></div>
         </div>
         <div class="flex flex-wrap justify-center gap-3">
-          <button id="res-claim-cert-btn" type="button" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Download PDF Certificate</button>
+          <button id="res-claim-cert-btn" type="button" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Download PDF Certificate</button>
           <a href="../dashboard/" class="px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-bold">Open Dashboard</a>
           <button id="res-back-catalog-btn" type="button" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">All Quizzes</button>
         </div>
@@ -166,7 +166,7 @@ export function getAppPages() {
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h3 class="text-base font-extrabold text-slate-900">Answer Review</h3>
           <div class="flex gap-1.5">
-            <button type="button" data-res-filter="all" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">All</button>
+            <button type="button" data-res-filter="all" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#172B4D] text-white">All</button>
             <button type="button" data-res-filter="wrong" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 text-slate-600">Wrong</button>
             <button type="button" data-res-filter="marked" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 text-slate-600">Marked</button>
           </div>
@@ -191,7 +191,7 @@ export function getAppPages() {
 
       <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-xs space-y-5">
         <div class="flex gap-2 border-b border-slate-100 pb-3">
-          <button id="auth-tab-login" data-auth-tab="login" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white">Login</button>
+          <button id="auth-tab-login" data-auth-tab="login" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold bg-[#172B4D] text-white">Login</button>
           <button id="auth-tab-register" data-auth-tab="register" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600">Register</button>
           <button id="auth-tab-forgot" data-auth-tab="forgot" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600">Forgot</button>
         </div>
@@ -207,7 +207,7 @@ export function getAppPages() {
               <label for="login-password" class="block text-xs font-bold text-slate-700 mb-1">Password</label>
               <input id="login-password" type="password" required autocomplete="current-password" placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
             </div>
-            <button id="login-submit-btn" type="submit" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Login to QuizSthal</button>
+            <button id="login-submit-btn" type="submit" class="w-full py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Login to QuizSthal</button>
           </div>
         </form>
 
@@ -259,7 +259,7 @@ export function getAppPages() {
       <h1 class="text-xl font-extrabold text-slate-900">Student Dashboard</h1>
       <p class="text-sm text-slate-600">Sign in to view your enrolled courses, 30-day challenge progress, quiz history, and certificates.</p>
       <div class="flex justify-center gap-3">
-        <a href="../auth/?next=dashboard/" class="px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-sm font-bold">Login</a>
+        <a href="../auth/?next=dashboard/" class="px-5 py-2.5 rounded-xl bg-[#172B4D] text-white text-sm font-bold">Login</a>
         <a href="../auth/?mode=register&amp;next=dashboard/" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-bold">Register</a>
       </div>
     </div>
@@ -279,21 +279,21 @@ export function getAppPages() {
             <div class="text-[10px] uppercase font-bold text-amber-200">Certificates</div>
             <div id="dash-stat-certs" class="text-lg font-extrabold">0</div>
           </div>
-          <a id="dash-resume-btn" href="../learn/" class="px-4 py-2.5 rounded-xl bg-white text-indigo-800 hover:bg-indigo-50 text-xs sm:text-sm font-extrabold">Resume Learning →</a>
+          <a id="dash-resume-btn" href="../learn/" class="px-4 py-2.5 rounded-xl bg-white text-[#172B4D] hover:bg-[#F0FDFA] text-xs sm:text-sm font-extrabold">Resume Learning →</a>
         </div>
       </section>
 
-      <div class="text-xs font-semibold text-indigo-800 bg-indigo-50 border border-indigo-200 rounded-xl px-4 py-2.5">
+      <div class="text-xs font-semibold text-[#172B4D] bg-[#F0FDFA] border border-[#99F6E4] rounded-xl px-4 py-2.5">
         Quick Resume: <span id="dash-resume-label">Continue your learning path</span>
       </div>
 
       <section class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-2">
         <div class="flex items-center justify-between">
           <h2 class="text-base font-extrabold text-slate-900">30 Days Computer Challenge Progress</h2>
-          <span id="dash-challenge-days" class="text-sm font-extrabold text-indigo-600">0 / 30 Days</span>
+          <span id="dash-challenge-days" class="text-sm font-extrabold text-[#0F766E]">0 / 30 Days</span>
         </div>
         <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
-          <div id="dash-challenge-bar" class="h-full bg-indigo-600 rounded-full" style="width:0%"></div>
+          <div id="dash-challenge-bar" class="h-full bg-[#172B4D] rounded-full" style="width:0%"></div>
         </div>
         <p id="dash-challenge-hint" class="text-xs text-slate-500"></p>
       </section>
@@ -339,14 +339,14 @@ export function getAppPages() {
       contentHtml: `
     <div class="max-w-2xl mx-auto space-y-6">
       <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-4">
-        <span class="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">Official Registry</span>
+        <span class="inline-block px-3 py-1 rounded-full bg-[#F0FDFA] text-[#0F766E] text-xs font-bold">Official Registry</span>
         <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Verify QuizSthal Certificate</h1>
         <p class="text-sm text-slate-600">Enter the Certificate Number printed on the certificate (or scan its QR code) to verify authenticity.</p>
 
         <form id="verify-search-form" class="flex flex-wrap gap-2">
           <label for="verify-input-id" class="sr-only">Certificate ID</label>
           <input id="verify-input-id" type="text" required placeholder="Enter Certificate ID (e.g. QS-2026-000101)" class="flex-1 min-w-[200px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-mono uppercase" />
-          <button type="submit" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Verify Now</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Verify Now</button>
         </form>
       </section>
 
@@ -365,7 +365,7 @@ export function getAppPages() {
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
           <div><div class="text-xs text-slate-500">Student Name</div><div id="verify-student-name" class="font-extrabold text-slate-900 text-base">—</div></div>
-          <div><div class="text-xs text-slate-500">Course / Assessment</div><div id="verify-course-title" class="font-bold text-indigo-700">—</div></div>
+          <div><div class="text-xs text-slate-500">Course / Assessment</div><div id="verify-course-title" class="font-bold text-[#0F766E]">—</div></div>
           <div><div class="text-xs text-slate-500">Issue Date</div><div id="verify-issue-date" class="font-semibold text-slate-800">—</div></div>
           <div><div class="text-xs text-slate-500">Score &amp; Grade</div><div id="verify-score-grade" class="font-semibold text-slate-800">—</div></div>
         </div>
@@ -398,7 +398,7 @@ export function getAppPages() {
           <label for="adm-login-password" class="block text-xs font-bold text-slate-700 mb-1">Password</label>
           <input id="adm-login-password" type="password" required autocomplete="current-password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
         </div>
-        <button type="submit" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Sign In to Admin Panel</button>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-bold">Sign In to Admin Panel</button>
       </form>
     </section>
 
@@ -409,13 +409,13 @@ export function getAppPages() {
           <p class="text-xs text-slate-500">Real-time Students, Quizzes, Courses, 30-Day Challenge &amp; Certificate Registry</p>
         </div>
         <div class="flex gap-2">
-          <button id="adm-refresh-all-btn" type="button" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold">Sync Backend</button>
+          <button id="adm-refresh-all-btn" type="button" class="px-3.5 py-2 rounded-xl bg-[#172B4D] text-white text-xs font-semibold">Sync Backend</button>
           <button id="adm-logout-btn" type="button" class="px-3.5 py-2 rounded-xl border border-rose-200 text-rose-600 text-xs font-semibold">Logout</button>
         </div>
       </div>
 
       <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
-        <button data-admin-tab="overview" type="button" class="admin-tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white">Overview</button>
+        <button data-admin-tab="overview" type="button" class="admin-tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-[#172B4D] text-white">Overview</button>
         <button data-admin-tab="students" type="button" class="admin-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600">Students</button>
         <button data-admin-tab="quizzes" type="button" class="admin-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600">Quizzes &amp; Banks</button>
         <button data-admin-tab="courses" type="button" class="admin-tab-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600">Courses &amp; 30-Day</button>
@@ -425,7 +425,7 @@ export function getAppPages() {
 
       <div id="admin-tab-overview" class="space-y-6">
         <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
-          <div class="bg-white rounded-xl border border-slate-200 p-4"><div class="text-[11px] font-bold text-slate-500">Total Students</div><div id="adm-stat-total-students" class="text-2xl font-extrabold text-indigo-600">0</div></div>
+          <div class="bg-white rounded-xl border border-slate-200 p-4"><div class="text-[11px] font-bold text-slate-500">Total Students</div><div id="adm-stat-total-students" class="text-2xl font-extrabold text-[#0F766E]">0</div></div>
           <div class="bg-white rounded-xl border border-slate-200 p-4"><div class="text-[11px] font-bold text-slate-500">Active Students</div><div id="adm-stat-active-students" class="text-2xl font-extrabold text-emerald-600">0</div></div>
           <div class="bg-white rounded-xl border border-slate-200 p-4"><div class="text-[11px] font-bold text-slate-500">Quizzes</div><div id="adm-stat-total-quizzes" class="text-2xl font-extrabold text-slate-900">0</div></div>
           <div class="bg-white rounded-xl border border-slate-200 p-4"><div class="text-[11px] font-bold text-slate-500">Courses</div><div id="adm-stat-total-courses" class="text-2xl font-extrabold text-slate-900">4</div></div>
@@ -464,7 +464,7 @@ export function getAppPages() {
             <div><label for="adm-nq-dur" class="block text-xs font-bold mb-1">Mins</label><input id="adm-nq-dur" type="number" value="20" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" /></div>
             <div><label for="adm-nq-pass" class="block text-xs font-bold mb-1">Pass%</label><input id="adm-nq-pass" type="number" value="40" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" /></div>
           </div>
-          <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-semibold">+ Create Quiz</button>
+          <button type="submit" class="px-4 py-2 rounded-xl bg-[#172B4D] text-white text-sm font-semibold">+ Create Quiz</button>
         </form>
 
         <div id="adm-quizzes-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
@@ -485,7 +485,7 @@ export function getAppPages() {
             <input id="adm-aq-c1" placeholder="Option B" required class="px-3 py-2 rounded-lg border border-slate-300 text-xs" />
             <input id="adm-aq-c2" placeholder="Option C" required class="px-3 py-2 rounded-lg border border-slate-300 text-xs" />
             <input id="adm-aq-c3" placeholder="Option D" required class="px-3 py-2 rounded-lg border border-slate-300 text-xs" />
-            <button type="submit" class="sm:col-span-2 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">Add Question to Selected Bank</button>
+            <button type="submit" class="sm:col-span-2 py-2 rounded-lg bg-[#172B4D] text-white text-xs font-bold">Add Question to Selected Bank</button>
           </form>
           <div id="adm-questions-list" class="space-y-3"></div>
         </div>
@@ -495,7 +495,7 @@ export function getAppPages() {
         <form id="adm-course-form" class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <h2 class="text-sm font-extrabold text-slate-900">Create or Edit Course (CMS)</h2>
-            <button id="adm-c-reset-btn" type="button" class="text-xs font-semibold text-indigo-600 hover:underline">+ New Course Form</button>
+            <button id="adm-c-reset-btn" type="button" class="text-xs font-semibold text-[#0F766E] hover:underline">+ New Course Form</button>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div><label for="adm-c-id" class="block text-xs font-bold mb-1">Course ID / Slug</label><input id="adm-c-id" required placeholder="e.g. ms-word" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs" /></div>
@@ -509,19 +509,19 @@ export function getAppPages() {
           </div>
           <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
             <div class="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-700">
-              <label class="inline-flex items-center gap-2 cursor-pointer"><input id="adm-c-pub" type="checkbox" class="w-4 h-4 text-indigo-600 rounded" /> Published (visible to students)</label>
-              <label class="inline-flex items-center gap-2 cursor-pointer"><input id="adm-c-html" type="checkbox" class="w-4 h-4 text-indigo-600 rounded" /> Enable HTML Live Editor</label>
+              <label class="inline-flex items-center gap-2 cursor-pointer"><input id="adm-c-pub" type="checkbox" class="w-4 h-4 text-[#0F766E] rounded" /> Published (visible to students)</label>
+              <label class="inline-flex items-center gap-2 cursor-pointer"><input id="adm-c-html" type="checkbox" class="w-4 h-4 text-[#0F766E] rounded" /> Enable HTML Live Editor</label>
             </div>
-            <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Save Course &amp; Sync to Cloud</button>
+            <button type="submit" class="px-4 py-2 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-xs font-bold">Save Course &amp; Sync to Cloud</button>
           </div>
         </form>
 
         <div id="adm-courses-list" class="space-y-3"></div>
 
-        <div id="adm-course-studio" class="hidden bg-white rounded-2xl border-2 border-indigo-200 p-5 space-y-5">
+        <div id="adm-course-studio" class="hidden bg-white rounded-2xl border-2 border-[#99F6E4] p-5 space-y-5">
           <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-3">
             <div>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Curriculum &amp; YouTube Video Manager</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#0F766E]">Curriculum &amp; YouTube Video Manager</span>
               <h3 id="adm-studio-course-title" class="text-lg font-extrabold text-slate-900">Course Studio</h3>
             </div>
             <button id="adm-studio-sync-btn" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Sync Full Curriculum to Cloud</button>
@@ -533,7 +533,7 @@ export function getAppPages() {
                 <div class="text-xs font-extrabold uppercase text-slate-700">1. Modules</div>
                 <form id="adm-add-module-form" class="flex gap-2">
                   <input id="adm-mod-title-input" required placeholder="New Module Title..." class="flex-1 px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs bg-white" />
-                  <button type="submit" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold">+ Add</button>
+                  <button type="submit" class="px-3 py-1.5 rounded-lg bg-[#172B4D] text-white text-xs font-bold">+ Add</button>
                 </form>
                 <div id="adm-modules-list" class="space-y-1.5"></div>
               </div>
@@ -561,9 +561,9 @@ export function getAppPages() {
                 <div><label for="adm-l-quiz-id" class="block text-xs font-bold mb-1">Linked Quiz ID (optional)</label><input id="adm-l-quiz-id" placeholder="e.g. mock-fundamentals" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white font-mono" /></div>
               </div>
 
-              <div class="rounded-xl bg-white border border-indigo-200 p-3.5 space-y-3">
+              <div class="rounded-xl bg-white border border-[#99F6E4] p-3.5 space-y-3">
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span class="text-xs font-extrabold text-indigo-800">YouTube Video Attachment (Zero Local Video Uploads)</span>
+                  <span class="text-xs font-extrabold text-[#172B4D]">YouTube Video Attachment (Zero Local Video Uploads)</span>
                   <span id="adm-l-yt-status" class="text-[11px] font-bold text-slate-500">No video linked</span>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -574,7 +574,7 @@ export function getAppPages() {
                   <div class="sm:col-span-2"><label for="adm-l-yt-desc" class="block text-[11px] font-bold mb-1">Video Description</label><input id="adm-l-yt-desc" placeholder="Short summary shown under video..." class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs" /></div>
                 </div>
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                  <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 cursor-pointer"><input id="adm-l-yt-pub" type="checkbox" checked class="w-4 h-4 text-indigo-600 rounded" /> Publish Video</label>
+                  <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 cursor-pointer"><input id="adm-l-yt-pub" type="checkbox" checked class="w-4 h-4 text-[#0F766E] rounded" /> Publish Video</label>
                   <button id="adm-l-yt-preview-btn" type="button" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold">Preview Video ▶</button>
                 </div>
                 <img id="adm-l-yt-thumb-preview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="YouTube thumbnail preview" class="hidden w-56 aspect-video rounded-lg border border-slate-200 object-cover" />
@@ -596,14 +596,14 @@ export function getAppPages() {
                   <div><label for="adm-l-notes-url" class="block text-xs font-bold mb-1">Downloadable Notes / PDF URL (optional)</label><input id="adm-l-notes-url" placeholder="https://..." class="w-full px-3 py-1.5 rounded-lg border border-slate-300 text-xs bg-white" /></div>
                   <div><label for="adm-l-practice-url" class="block text-xs font-bold mb-1">Practice File URL (optional)</label><input id="adm-l-practice-url" placeholder="https://..." class="w-full px-3 py-1.5 rounded-lg border border-slate-300 text-xs bg-white" /></div>
                 </div>
-                <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer"><input id="adm-l-html" type="checkbox" class="w-4 h-4 text-indigo-600 rounded" /> Enable Interactive HTML Sandbox for this lesson</label>
+                <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer"><input id="adm-l-html" type="checkbox" class="w-4 h-4 text-[#0F766E] rounded" /> Enable Interactive HTML Sandbox for this lesson</label>
                 <div><label for="adm-l-starter-html" class="block text-xs font-bold mb-1">Starter HTML Code (if sandbox enabled)</label><textarea id="adm-l-starter-html" rows="3" class="w-full px-3 py-1.5 rounded-lg border border-slate-300 text-xs bg-white font-mono"></textarea></div>
                 <div><label for="adm-l-pquiz-json" class="block text-xs font-bold mb-1">Quick Practice Questions JSON Array</label><textarea id="adm-l-pquiz-json" rows="3" placeholder='[{"prompt":"...","choices":["A","B","C","D"],"correctIndex":0}]' class="w-full px-3 py-1.5 rounded-lg border border-slate-300 text-xs bg-white font-mono"></textarea></div>
               </div>
 
               <div class="flex flex-wrap justify-end gap-2">
                 <button id="adm-l-delete-btn" type="button" class="px-3.5 py-2 rounded-xl border border-rose-200 text-rose-600 text-xs font-bold">Delete Lesson</button>
-                <button type="submit" class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Save Lesson &amp; Sync to Cloud</button>
+                <button type="submit" class="px-5 py-2 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-xs font-bold">Save Lesson &amp; Sync to Cloud</button>
               </div>
             </form>
           </div>
@@ -633,7 +633,7 @@ export function getAppPages() {
           </div>
           <div><label for="adm-set-supa-url" class="block text-xs font-bold mb-1">Supabase URL</label><input id="adm-set-supa-url" type="url" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" /></div>
           <div><label for="adm-set-supa-anon" class="block text-xs font-bold mb-1">Supabase Publishable Key (Anon)</label><input id="adm-set-supa-anon" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" /></div>
-          <button type="submit" class="px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-sm font-bold">Save Settings</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#172B4D] text-white text-sm font-bold">Save Settings</button>
         </form>
       </div>
     </section>
