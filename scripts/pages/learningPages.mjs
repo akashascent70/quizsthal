@@ -134,6 +134,28 @@ export function getLearningPages(siteUrl) {
       description: 'Learn Computer Basics from zero in simple Hindi & Hinglish across 7 structured modules with practical examples, mini-tasks, and verifiable PDF certificate.',
       activeNav: 'learn',
       extraScripts: ['assets/js/quizsthal-certificate.js', 'assets/js/quizsthal-roadmap.js'],
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Course',
+            name: 'Computer Basics: Zero to Hero',
+            url: `${siteUrl}/learn/computer-basics/`,
+            description: 'Learn Computer Basics from zero in simple Hindi & Hinglish across 7 structured modules with practical examples, mini-tasks, and verifiable PDF certificate.',
+            isAccessibleForFree: true,
+            inLanguage: ['en', 'hi'],
+            provider: { '@type': 'EducationalOrganization', name: 'QuizSthal', url: `${siteUrl}/` },
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'QuizSthal', item: `${siteUrl}/` },
+              { '@type': 'ListItem', position: 2, name: 'Learning Path', item: `${siteUrl}/learn/` },
+              { '@type': 'ListItem', position: 3, name: 'Computer Basics', item: `${siteUrl}/learn/computer-basics/` },
+            ],
+          },
+        ],
+      },
       contentHtml: renderRoadmapShell({
         courseId: 'computer-basics',
         jsonPath: 'assets/data/courses/computer-basics.json',
@@ -149,6 +171,28 @@ export function getLearningPages(siteUrl) {
       description: 'Join the 30 Days Computer Challenge on QuizSthal: daily lessons, real-life tasks, weekly assessments, Day 30 Final Exam, and verified PDF certificate.',
       activeNav: 'learn',
       extraScripts: ['assets/js/quizsthal-certificate.js', 'assets/js/quizsthal-roadmap.js'],
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Course',
+            name: '30 Days Computer Challenge',
+            url: `${siteUrl}/learn/30-days-challenge/`,
+            description: 'Daily computer literacy lessons, practical assignments, weekly assessments, Day 30 Final Exam, and verified PDF certificate.',
+            isAccessibleForFree: true,
+            inLanguage: ['en', 'hi'],
+            provider: { '@type': 'EducationalOrganization', name: 'QuizSthal', url: `${siteUrl}/` },
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'QuizSthal', item: `${siteUrl}/` },
+              { '@type': 'ListItem', position: 2, name: 'Learning Path', item: `${siteUrl}/learn/` },
+              { '@type': 'ListItem', position: 3, name: '30 Days Computer Challenge', item: `${siteUrl}/learn/30-days-challenge/` },
+            ],
+          },
+        ],
+      },
       contentHtml: renderRoadmapShell({
         courseId: '30-days-challenge',
         jsonPath: 'assets/data/courses/challenge-30.json',
@@ -164,6 +208,28 @@ export function getLearningPages(siteUrl) {
       description: 'Master MS Word, MS Excel (SUM, IF, VLOOKUP/XLOOKUP, Pivot Tables, Charts), and MS PowerPoint with practical office projects and PDF certificate.',
       activeNav: 'learn',
       extraScripts: ['assets/js/quizsthal-certificate.js', 'assets/js/quizsthal-roadmap.js'],
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Course',
+            name: 'Complete MS Office Course',
+            url: `${siteUrl}/learn/ms-office/`,
+            description: 'Master MS Word, MS Excel (SUM, IF, VLOOKUP, Pivot Tables, Charts), and MS PowerPoint with practical office projects.',
+            isAccessibleForFree: true,
+            inLanguage: ['en', 'hi'],
+            provider: { '@type': 'EducationalOrganization', name: 'QuizSthal', url: `${siteUrl}/` },
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'QuizSthal', item: `${siteUrl}/` },
+              { '@type': 'ListItem', position: 2, name: 'Learning Path', item: `${siteUrl}/learn/` },
+              { '@type': 'ListItem', position: 3, name: 'Complete MS Office Course', item: `${siteUrl}/learn/ms-office/` },
+            ],
+          },
+        ],
+      },
       contentHtml: renderRoadmapShell({
         courseId: 'ms-office',
         jsonPath: 'assets/data/courses/ms-office.json',
@@ -192,6 +258,7 @@ export function getLearningPages(siteUrl) {
       rootPrefix: '../../',
       title: 'Course Roadmap & Video Lessons | QuizSthal',
       description: 'Watch lazy-loaded Hindi 2D explainer YouTube lessons, read structured theory, practice real tasks, run HTML code exercises, and earn verified QuizSthal certificates.',
+      robots: 'noindex, follow',
       activeNav: 'learn',
       extraScripts: ['assets/js/quizsthal-certificate.js', 'assets/js/quizsthal-roadmap.js'],
       contentHtml: renderRoadmapShell({

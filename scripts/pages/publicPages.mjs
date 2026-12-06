@@ -3,8 +3,8 @@ export function getPublicPages(siteUrl) {
     {
       relPath: 'index.html',
       rootPrefix: './',
-      title: 'QuizSthal — Learn. Practice. Achieve. | Free Educational Platform',
-      description: 'QuizSthal is a 100% free, ultra-lightweight educational platform featuring structured roadmap learning paths, 30 Days Computer Challenge, Complete MS Office Course, Student Quizzes, and QR-verified PDF certificates.',
+      title: 'QuizSthal – Free Online Quizzes, Computer Learning & Practice',
+      description: 'Learn computer basics from zero to advanced with free lessons, practical examples, online quizzes, assessments, and a 30 Days Challenge on QuizSthal.',
       activeNav: '',
       jsonLd: {
         '@context': 'https://schema.org',
@@ -13,7 +13,9 @@ export function getPublicPages(siteUrl) {
             '@type': 'EducationalOrganization',
             name: 'QuizSthal',
             url: `${siteUrl}/`,
-            description: 'Free lightweight Hindi & English educational platform with structured learning roadmaps, quizzes, and verifiable certificates.',
+            logo: `${siteUrl}/assets/img/quizsthal-logo.svg`,
+            sameAs: ['https://github.com/akashascent70/quizsthal'],
+            description: 'Free lightweight Hindi & English educational platform with structured learning roadmaps, computer quizzes, and verifiable certificates.',
           },
           {
             '@type': 'WebSite',
@@ -111,12 +113,33 @@ export function getPublicPages(siteUrl) {
       </div>
     </section>
 
-    <section class="qs-card p-6 flex flex-wrap items-center justify-between gap-4">
+    <section class="qs-card p-6 flex flex-wrap items-center justify-between gap-4 mb-10">
       <div>
         <h2 class="font-display text-lg font-bold text-[#172B4D]">Verify a QuizSthal Certificate</h2>
         <p class="text-xs sm:text-sm text-[#667085] mt-0.5">Scan the certificate QR code or enter any Certificate ID (e.g. QS-2026-000101) to check authenticity instantly.</p>
       </div>
       <a href="./verify/" class="px-5 py-2.5 rounded-xl bg-[#172B4D] hover:bg-[#243B5A] text-white text-sm font-semibold">Verify Certificate →</a>
+    </section>
+
+    <section class="qs-card p-6 sm:p-8 space-y-5">
+      <div class="max-w-3xl">
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-[#172B4D] mb-2">About QuizSthal &amp; Frequently Asked Questions</h2>
+        <p class="text-sm text-[#667085] leading-relaxed">
+          <strong>QuizSthal</strong> is a free Hindi and English online learning and practice platform built for beginners, students, and job seekers. Practice structured computer basics, MS Office workflows, IT skills, soft skills, and vocational quizzes — all without paid subscriptions or heavy downloads.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+        <div class="p-4 rounded-xl bg-[#F7F9FC] border border-[#E4E9F0]">
+          <h3 class="font-bold text-[#172B4D] mb-1">Is QuizSthal completely free?</h3>
+          <p class="text-xs sm:text-sm text-[#667085]">Yes. All learning roadmaps, the 30 Days Computer Challenge, practice quizzes, study notes, and QR-verifiable PDF certificates are 100% free.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-[#F7F9FC] border border-[#E4E9F0]">
+          <h3 class="font-bold text-[#172B4D] mb-1">What courses and quizzes can I practice?</h3>
+          <p class="text-xs sm:text-sm text-[#667085]">
+            Explore <a href="./learn/computer-basics/" class="text-[#0F766E] font-semibold hover:underline">Computer Basics</a>, <a href="./learn/ms-office/" class="text-[#0F766E] font-semibold hover:underline">MS Word, Excel &amp; PowerPoint</a>, the <a href="./learn/30-days-challenge/" class="text-[#0F766E] font-semibold hover:underline">30 Days Challenge</a>, <a href="./it-skills-quiz/" class="text-[#0F766E] font-semibold hover:underline">IT Skills Quiz</a>, <a href="./soft-skills-quiz/" class="text-[#0F766E] font-semibold hover:underline">Soft Skills Quiz</a>, <a href="./sample-tailoring-quiz/" class="text-[#0F766E] font-semibold hover:underline">Tailoring Quiz</a>, and the <a href="./study-guide/" class="text-[#0F766E] font-semibold hover:underline">Study Guide</a>.
+          </p>
+        </div>
+      </div>
     </section>`,
     },
     {

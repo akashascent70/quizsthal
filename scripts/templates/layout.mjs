@@ -35,13 +35,18 @@ export function renderPage({
     ? `  <script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n  </script>\n`
     : '';
 
+  const gscMeta =
+    relPath === 'index.html'
+      ? `  <meta name="google-site-verification" content="0OpsGOHOnIGGoMCRtU29nQqXTsgEr_X8LP-dLoMkBa4" />\n`
+      : '';
+
   return `<!DOCTYPE html>
 <html lang="en-IN" data-root-prefix="${r}">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#172B4D" />
-  <title>${title}</title>
+${gscMeta}  <title>${title}</title>
   <meta name="description" content="${description}" />
   <meta name="robots" content="${robots}" />
   <link rel="canonical" href="${canonicalUrl}" />
