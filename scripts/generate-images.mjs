@@ -17,8 +17,8 @@ const ogHtml = `<!DOCTYPE html>
   body {
     width: 1200px;
     height: 630px;
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif;
-    background: linear-gradient(135deg, #172B4D 0%, #243B5A 52%, #0F766E 100%);
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #172B4D 0%, #172B4D 60%, #134E4A 60%, #134E4A 78%, #0F766E 78%, #0F766E 100%);
     color: #ffffff;
     display: flex;
     align-items: center;
@@ -30,7 +30,7 @@ const ogHtml = `<!DOCTYPE html>
   .left { max-width: 700px; }
   .pill {
     display: inline-block; padding: 8px 18px; border-radius: 999px;
-    background: rgba(255,255,255,0.16); color: #99F6E4; font-weight: 700;
+    background: #1E3A5F; border: 1px solid #2DD4BF; color: #99F6E4; font-weight: 700;
     font-size: 18px; letter-spacing: 0.4px; margin-bottom: 22px;
   }
   .brand-row { display: flex; align-items: center; gap: 20px; margin-bottom: 18px; }
@@ -39,12 +39,12 @@ const ogHtml = `<!DOCTYPE html>
   .subtitle { font-size: 25px; font-weight: 500; line-height: 1.4; color: #E2E8F0; margin-bottom: 28px; }
   .tags { display: flex; flex-wrap: wrap; gap: 12px; }
   .tag {
-    background: rgba(15, 23, 42, 0.35); border: 1px solid rgba(255,255,255,0.22);
+    background: #0F172A; border: 1px solid #334155;
     padding: 10px 16px; border-radius: 12px; font-size: 17px; font-weight: 600;
   }
   .card {
-    width: 340px; background: rgba(255,255,255,0.97); color: #172033;
-    border-radius: 24px; padding: 28px; box-shadow: 0 24px 60px rgba(15,23,42,0.35);
+    width: 340px; background: #FFFFFF; color: #172033;
+    border: 3px solid #2DD4BF; border-radius: 24px; padding: 28px;
   }
   .card-title { font-size: 14px; font-weight: 800; color: #0F766E; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 14px; }
   .stat { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
