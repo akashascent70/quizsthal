@@ -11,8 +11,14 @@ const HTML_ROUTES = [
   'learn/computer-basics/index.html',
   'learn/30-days-challenge/index.html',
   'learn/ms-office/index.html',
+  'learn/ms-word/index.html',
+  'learn/ms-excel/index.html',
+  'learn/ms-powerpoint/index.html',
   'learn/other-courses/index.html',
   'learn/course/index.html',
+  'courses/index.html',
+  'kanpur-computer-classes/index.html',
+  'faqs/index.html',
   'auth/index.html',
   'dashboard/index.html',
   'admin/index.html',
@@ -137,6 +143,13 @@ for (const relFile of HTML_ROUTES) {
       collectUrls(structuredData);
       assert(structuredUrls.length > 0, `${relFile}: JSON-LD must contain website URLs`);
       assert(structuredUrls.every((url) => url.startsWith(`${SITE_URL}/`)), `${relFile}: JSON-LD URL must use SITE_URL`);
+      if (relFile === 'index.html') {
+        const graph = Array.isArray(structuredData['@graph']) ? structuredData['@graph'] : [];
+        const org = graph.find((n) => n['@type'] === 'EducationalOrganization');
+        const site = graph.find((n) => n['@type'] === 'WebSite');
+        assert(org && Array.isArray(org.alternateName) && org.alternateName.includes('Quiz Sthal'), 'index.html: EducationalOrganization must list "Quiz Sthal" in alternateName');
+        assert(site && Array.isArray(site.alternateName) && site.alternateName.includes('Quiz Sthal'), 'index.html: WebSite must list "Quiz Sthal" in alternateName');
+      }
     } catch (error) {
       assert(false, `${relFile}: invalid JSON-LD (${error.message})`);
     }

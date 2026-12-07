@@ -468,6 +468,7 @@
       }
     }
 
+    Shell.trackEvent('course_lesson_complete', { course_id: activeCourseId, lesson_id: activeLesson.id, score });
     Shell.showToast(`"${activeLesson.shortTitle || activeLesson.title}" marked complete!`, 'success');
     renderRoadmap();
 

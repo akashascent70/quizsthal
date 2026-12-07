@@ -5,23 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#172B4D" />
   <title>Page Not Found (404) | QuizSthal</title>
-  <meta name="description" content="The requested QuizSthal page could not be found. Continue to Student Quiz, Learning Path, or Certificate Verification." />
+  <meta name="description" content="The requested QuizSthal page could not be found. Continue to Student Quiz, Learning Path, Courses, or Certificate Verification." />
   <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="https://quizsthal.pages.dev/404.html" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/img/icon-192.png" />
   <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/playfair-display-latin-700.woff2" crossorigin />
 
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="QuizSthal" />
   <meta property="og:title" content="Page Not Found (404) | QuizSthal" />
-  <meta property="og:description" content="The requested QuizSthal page could not be found. Continue to Student Quiz, Learning Path, or Certificate Verification." />
+  <meta property="og:description" content="The requested QuizSthal page could not be found. Continue to Student Quiz, Learning Path, Courses, or Certificate Verification." />
   <meta property="og:url" content="https://quizsthal.pages.dev/404.html" />
   <meta property="og:image" content="https://quizsthal.pages.dev/assets/img/og-quizsthal.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Page Not Found (404) | QuizSthal" />
-  <meta name="twitter:description" content="The requested QuizSthal page could not be found. Continue to Student Quiz, Learning Path, or Certificate Verification." />
+  <meta name="twitter:description" content="The requested QuizSthal page could not be found. Continue to Student Quiz, Learning Path, Courses, or Certificate Verification." />
   <meta name="twitter:image" content="https://quizsthal.pages.dev/assets/img/og-quizsthal.png" />
 
   <link rel="stylesheet" href="/assets/css/quizsthal.css" />
@@ -80,27 +83,41 @@
 
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
 
-    <section class="max-w-lg mx-auto bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-xs space-y-4 my-8">
+    <section class="max-w-lg mx-auto bg-white rounded-2xl border border-[#E4E9F0] p-8 text-center shadow-xs space-y-4 my-8">
       <span class="inline-block px-3 py-1 rounded-full bg-[#F0FDFA] text-[#0F766E] text-xs font-bold">Error 404</span>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Page Not Found</h1>
-      <p class="text-sm text-slate-600">Sorry, the page you requested does not exist on QuizSthal. Use the links below to get back on track.</p>
+      <h1 class="font-display text-2xl sm:text-3xl font-bold text-[#172B4D]">Page Not Found</h1>
+      <p class="text-sm text-[#667085]">Sorry, the page you requested does not exist on QuizSthal (Quiz Sthal). Use the links below to get back on track.</p>
       <div class="flex flex-wrap justify-center gap-2 pt-2">
         <a href="/" class="px-4 py-2 rounded-xl bg-[#172B4D] text-white text-sm font-semibold">QuizSthal Home</a>
-        <a href="/quiz/" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Student Quiz</a>
-        <a href="/learn/" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Learning Path</a>
+        <a href="/courses/" class="px-4 py-2 rounded-xl bg-[#0F766E] text-white text-sm font-semibold">Computer Courses</a>
+        <a href="/quiz/" class="px-4 py-2 rounded-xl border border-[#E4E9F0] text-[#172B4D] text-sm font-semibold">Student Quiz</a>
+        <a href="/learn/" class="px-4 py-2 rounded-xl border border-[#E4E9F0] text-[#172B4D] text-sm font-semibold">Learning Path</a>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-[#E4E9F0] bg-white py-7 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-4 text-xs text-[#667085]">
-      <div>
-        <strong class="text-[#172B4D]">QuizSthal</strong> — Learn. Practice. Achieve.
-        <span class="mx-2 text-slate-300">•</span>
-        <span>100% Free Educational Platform</span>
+  <footer class="border-t border-[#E4E9F0] bg-white py-8 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-4 text-xs text-[#667085]">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <strong class="text-[#172B4D]">QuizSthal</strong> (also written as <strong>Quiz Sthal</strong> &amp; <strong>Quiz-Sthal</strong>) — Learn. Practice. Achieve.
+          <span class="mx-2 text-slate-300">•</span>
+          <span>Computer Education &amp; Free Online Learning Platform</span>
+          <span class="mx-2 text-slate-300">•</span>
+          <span>Khalsa College (Ascent College), Kanpur, Uttar Pradesh</span>
+        </div>
+        <a href="/verify/" class="font-semibold text-[#0F766E] hover:underline">Verify Certificate →</a>
       </div>
-      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-4">
-        <a href="/verify/" class="font-semibold text-[#0F766E] hover:underline">Verify Certificate</a>
+      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-4 gap-y-2 pt-3 border-t border-[#E4E9F0]">
+        <a href="/courses/" class="font-semibold text-[#172B4D] hover:text-[#0F766E]">Computer Courses</a>
+        <a href="/learn/computer-basics/" class="hover:text-[#172B4D]">Computer Basics</a>
+        <a href="/learn/ms-word/" class="hover:text-[#172B4D]">MS Word</a>
+        <a href="/learn/ms-excel/" class="hover:text-[#172B4D]">MS Excel</a>
+        <a href="/learn/ms-powerpoint/" class="hover:text-[#172B4D]">MS PowerPoint</a>
+        <a href="/learn/30-days-challenge/" class="hover:text-[#172B4D]">30 Days Challenge</a>
+        <a href="/study-guide/" class="hover:text-[#172B4D]">Study Guide</a>
+        <a href="/kanpur-computer-classes/" class="font-semibold text-[#0F766E] hover:underline">Kanpur Center</a>
+        <a href="/faqs/" class="hover:text-[#172B4D]">FAQs</a>
         <a href="/about/" class="hover:text-[#172B4D]">About</a>
         <a href="/contact/" class="hover:text-[#172B4D]">Contact</a>
         <a href="/privacy/" class="hover:text-[#172B4D]">Privacy Policy</a>

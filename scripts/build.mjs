@@ -10,21 +10,22 @@ const root = process.cwd();
 const isWin = process.platform === 'win32';
 const tailwindBin = path.join(root, 'node_modules', '.bin', isWin ? 'tailwindcss.cmd' : 'tailwindcss');
 
-function loadSiteUrl() {
-  if (process.env.SITE_URL && process.env.SITE_URL.trim()) {
-    return process.env.SITE_URL.trim().replace(/\/+$/, '');
+function loadEnvVar(name, fallback = '') {
+  if (process.env[name] && process.env[name].trim()) {
+    return process.env[name].trim();
   }
   const envFile = path.join(root, '.env');
   if (fs.existsSync(envFile)) {
-    const match = fs.readFileSync(envFile, 'utf8').match(/^SITE_URL=(.+)$/m);
+    const match = fs.readFileSync(envFile, 'utf8').match(new RegExp(`^${name}=(.+)$`, 'm'));
     if (match && match[1].trim()) {
-      return match[1].trim().replace(/^["']|["']$/g, '').replace(/\/+$/, '');
+      return match[1].trim().replace(/^["']|["']$/g, '');
     }
   }
-  return 'https://quizsthal.pages.dev';
+  return fallback;
 }
 
-const SITE_URL = loadSiteUrl();
+const SITE_URL = loadEnvVar('SITE_URL', 'https://quizsthal.pages.dev').replace(/\/+$/, '');
+const GA_MEASUREMENT_ID = loadEnvVar('GA_MEASUREMENT_ID', '');
 console.log(`0. Generating QuizSthal static pages using SITE_URL=${SITE_URL}...`);
 
 const allPages = [
@@ -36,7 +37,11 @@ const allPages = [
 for (const page of allPages) {
   const outPath = path.join(root, page.relPath);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, renderPage({ ...page, siteUrl: SITE_URL }), 'utf8');
+  fs.writeFileSync(
+    outPath,
+    renderPage({ ...page, siteUrl: SITE_URL, gaMeasurementId: GA_MEASUREMENT_ID }),
+    'utf8'
+  );
 }
 console.log(`   Generated ${allPages.length} HTML routes.`);
 
@@ -71,13 +76,13 @@ manifest.start_url = `${SITE_URL}/`;
 manifest.scope = `${SITE_URL}/`;
 fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
 
-// Sync siteUrl inside assets/js/quizsthal-config.js without touching Supabase keys
+// Sync siteUrl & optional gaMeasurementId inside assets/js/quizsthal-config.js without touching Supabase keys
 const cfgPath = path.join(root, 'assets/js/quizsthal-config.js');
 if (fs.existsSync(cfgPath)) {
-  const updatedCfg = fs.readFileSync(cfgPath, 'utf8').replace(
-    /siteUrl:\s*'[^']*'/,
-    `siteUrl: '${SITE_URL}'`
-  );
+  const updatedCfg = fs
+    .readFileSync(cfgPath, 'utf8')
+    .replace(/siteUrl:\s*'[^']*'/, `siteUrl: '${SITE_URL}'`)
+    .replace(/gaMeasurementId:\s*'[^']*'/, `gaMeasurementId: '${GA_MEASUREMENT_ID}'`);
   fs.writeFileSync(cfgPath, updatedCfg, 'utf8');
 }
 
@@ -120,7 +125,13 @@ const requiredFiles = [
   'learn/computer-basics/index.html',
   'learn/30-days-challenge/index.html',
   'learn/ms-office/index.html',
+  'learn/ms-word/index.html',
+  'learn/ms-excel/index.html',
+  'learn/ms-powerpoint/index.html',
   'learn/other-courses/index.html',
+  'courses/index.html',
+  'kanpur-computer-classes/index.html',
+  'faqs/index.html',
   'auth/index.html',
   'dashboard/index.html',
   'admin/index.html',
@@ -168,6 +179,9 @@ const distRoots = [
   'verify',
   'about',
   'contact',
+  'courses',
+  'kanpur-computer-classes',
+  'faqs',
   'privacy',
   'terms',
   'it-skills-quiz',

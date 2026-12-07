@@ -404,6 +404,7 @@
 
     lastResultAttempt = attempt;
     resultReviewFilter = 'all';
+    Shell.trackEvent('quiz_submit', { quiz_id: attempt.quizId || attempt.courseId, score: attempt.score, percentage: attempt.percentage, passed: attempt.passed });
     renderResultView(attempt);
     showQuizView('quiz-view-result');
   }
@@ -591,6 +592,7 @@
       if (!restored) return Shell.showToast('No valid unfinished quiz found.', 'info');
       st.activeQuiz = restored;
       Shell.saveState(st);
+      Shell.trackEvent('quiz_resume', { quiz_id: restored.course, quiz_title: restored.quizTitle });
       mountLiveQuiz();
     });
 
@@ -647,6 +649,7 @@
         },
       });
       Shell.saveState(st);
+      Shell.trackEvent('quiz_start', { quiz_id: selectedQuizMeta.id, quiz_title: selectedQuizMeta.title });
       mountLiveQuiz();
     });
 

@@ -506,7 +506,7 @@ try {
     assert.ok((await page.textContent('h1')).includes('Page Not Found'));
 
     // Check all routes on Desktop & Mobile for zero console/HTTP errors & zero horizontal overflow
-    const routes = ['/', '/quiz/', '/learn/', '/learn/computer-basics/', '/learn/30-days-challenge/', '/learn/ms-office/', '/learn/other-courses/', '/learn/course/', '/auth/', '/dashboard/', '/verify/', '/about/', '/contact/', '/privacy/', '/terms/'];
+    const routes = ['/', '/courses/', '/kanpur-computer-classes/', '/faqs/', '/quiz/', '/learn/', '/learn/computer-basics/', '/learn/30-days-challenge/', '/learn/ms-office/', '/learn/ms-word/', '/learn/ms-excel/', '/learn/ms-powerpoint/', '/learn/other-courses/', '/learn/course/', '/it-skills-quiz/', '/soft-skills-quiz/', '/sample-tailoring-quiz/', '/study-guide/', '/auth/', '/dashboard/', '/verify/', '/about/', '/contact/', '/privacy/', '/terms/'];
     for (const vp of [{ name: 'Desktop', width: 1280, height: 900 }, { name: 'Mobile', width: 375, height: 812 }]) {
       const rCtx = await browser.newContext({ viewport: { width: vp.width, height: vp.height } });
       await attachMockSupabase(rCtx, store);

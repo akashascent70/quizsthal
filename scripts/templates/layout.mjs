@@ -1,5 +1,6 @@
 export function renderPage({
   siteUrl,
+  gaMeasurementId = '',
   relPath,
   rootPrefix,
   title,
@@ -14,6 +15,9 @@ export function renderPage({
   const cleanRel = relPath === 'index.html' ? '' : relPath.replace(/index\.html$/, '');
   const canonicalUrl = `${cleanSiteUrl}/${cleanRel}`;
   const ogImg = `${cleanSiteUrl}/assets/img/og-quizsthal.png`;
+  const cleanGaId = /^G-[A-Z0-9]+$/i.test(String(gaMeasurementId || '').trim())
+    ? String(gaMeasurementId).trim()
+    : '';
   const r = rootPrefix;
 
   const navBtnCls = (key) =>
@@ -35,6 +39,16 @@ export function renderPage({
     ? `  <script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n  </script>\n`
     : '';
 
+  const gaBlock = cleanGaId
+    ? `  <script async src="https://www.googletagmanager.com/gtag/js?id=${cleanGaId}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '${cleanGaId}', { anonymize_ip: true });
+  </script>\n`
+    : '';
+
   const gscMeta =
     relPath === 'index.html'
       ? `  <meta name="google-site-verification" content="0OpsGOHOnIGGoMCRtU29nQqXTsgEr_X8LP-dLoMkBa4" />\n`
@@ -51,9 +65,12 @@ ${gscMeta}  <title>${title}</title>
   <meta name="robots" content="${robots}" />
   <link rel="canonical" href="${canonicalUrl}" />
   <link rel="icon" type="image/svg+xml" href="${r}favicon.svg" />
+  <link rel="apple-touch-icon" href="${r}assets/img/icon-192.png" />
   <link rel="manifest" href="${r}site.webmanifest" />
+  <link rel="preload" as="font" type="font/woff2" href="${r}assets/fonts/playfair-display-latin-700.woff2" crossorigin />
 
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="QuizSthal" />
   <meta property="og:title" content="${title}" />
   <meta property="og:description" content="${description}" />
@@ -67,7 +84,7 @@ ${gscMeta}  <title>${title}</title>
   <meta name="twitter:image" content="${ogImg}" />
 
   <link rel="stylesheet" href="${r}assets/css/quizsthal.css" />
-${ldBlock}${scriptTags}
+${gaBlock}${ldBlock}${scriptTags}
 </head>
 <body class="min-h-screen flex flex-col bg-[#F7F9FC] text-[#172033]">
   <header class="bg-white border-b border-[#E4E9F0] sticky top-0 z-30">
@@ -121,15 +138,28 @@ ${ldBlock}${scriptTags}
 ${contentHtml}
   </main>
 
-  <footer class="border-t border-[#E4E9F0] bg-white py-7 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-4 text-xs text-[#667085]">
-      <div>
-        <strong class="text-[#172B4D]">QuizSthal</strong> — Learn. Practice. Achieve.
-        <span class="mx-2 text-slate-300">•</span>
-        <span>100% Free Educational Platform</span>
+  <footer class="border-t border-[#E4E9F0] bg-white py-8 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-4 text-xs text-[#667085]">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <strong class="text-[#172B4D]">QuizSthal</strong> (also written as <strong>Quiz Sthal</strong> &amp; <strong>Quiz-Sthal</strong>) — Learn. Practice. Achieve.
+          <span class="mx-2 text-slate-300">•</span>
+          <span>Computer Education &amp; Free Online Learning Platform</span>
+          <span class="mx-2 text-slate-300">•</span>
+          <span>Khalsa College (Ascent College), Kanpur, Uttar Pradesh</span>
+        </div>
+        <a href="${r}verify/" class="font-semibold text-[#0F766E] hover:underline">Verify Certificate →</a>
       </div>
-      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-4">
-        <a href="${r}verify/" class="font-semibold text-[#0F766E] hover:underline">Verify Certificate</a>
+      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-4 gap-y-2 pt-3 border-t border-[#E4E9F0]">
+        <a href="${r}courses/" class="font-semibold text-[#172B4D] hover:text-[#0F766E]">Computer Courses</a>
+        <a href="${r}learn/computer-basics/" class="hover:text-[#172B4D]">Computer Basics</a>
+        <a href="${r}learn/ms-word/" class="hover:text-[#172B4D]">MS Word</a>
+        <a href="${r}learn/ms-excel/" class="hover:text-[#172B4D]">MS Excel</a>
+        <a href="${r}learn/ms-powerpoint/" class="hover:text-[#172B4D]">MS PowerPoint</a>
+        <a href="${r}learn/30-days-challenge/" class="hover:text-[#172B4D]">30 Days Challenge</a>
+        <a href="${r}study-guide/" class="hover:text-[#172B4D]">Study Guide</a>
+        <a href="${r}kanpur-computer-classes/" class="font-semibold text-[#0F766E] hover:underline">Kanpur Center</a>
+        <a href="${r}faqs/" class="hover:text-[#172B4D]">FAQs</a>
         <a href="${r}about/" class="hover:text-[#172B4D]">About</a>
         <a href="${r}contact/" class="hover:text-[#172B4D]">Contact</a>
         <a href="${r}privacy/" class="hover:text-[#172B4D]">Privacy Policy</a>

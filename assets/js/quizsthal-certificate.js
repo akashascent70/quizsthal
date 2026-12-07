@@ -368,6 +368,7 @@
 
     const filename = `QuizSthal_Certificate_${cert.certificate_number.replace(/[^A-Za-z0-9_-]/g, '_')}.pdf`;
     doc.save(filename);
+    Shell.trackEvent('certificate_download', { course_id: cert.course_id, certificate_number: cert.certificate_number });
     Shell.showToast(`Downloaded ${filename}`, 'success');
   }
 

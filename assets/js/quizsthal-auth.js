@@ -114,6 +114,7 @@
         Shell.saveState(currentState);
         Shell.updateHeaderSessionUI();
         await Shell.syncStudentCloudProgress();
+        Shell.trackEvent('student_register', { method: 'email' });
         Shell.showToast('Registration successful! Welcome to QuizSthal.', 'success');
         redirectAfterAuth();
       });

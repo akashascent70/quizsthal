@@ -5,6 +5,7 @@ window.QUIZSTHAL_CONFIG = window.QUIZSTHAL_CONFIG || {
   brandName: 'QuizSthal',
   tagline: 'Learn. Practice. Achieve.',
   siteUrl: 'https://quizsthal.pages.dev',
+  gaMeasurementId: '',
   supabaseUrl: 'https://ovnxunebmkknawdwpuha.supabase.co',
   supabaseAnonKey: 'sb_publishable_8wPpCszJEUV4badjQFF0DQ_GVtyI5FI'
 };

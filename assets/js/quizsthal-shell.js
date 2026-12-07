@@ -270,6 +270,15 @@
     return st;
   }
 
+  function trackEvent(eventName, params) {
+    try {
+      const cfg = window.QUIZSTHAL_CONFIG || {};
+      const gaId = String(cfg.gaMeasurementId || '').trim();
+      if (!gaId || typeof window.gtag !== 'function') return;
+      window.gtag('event', String(eventName || 'interaction'), params && typeof params === 'object' ? params : {});
+    } catch {}
+  }
+
   function initShell() {
     const toggleBtn = document.getElementById('qs-mobile-menu-btn');
     const drawer = document.getElementById('qs-mobile-menu');
@@ -284,6 +293,19 @@
     if (logoutBtn) logoutBtn.addEventListener('click', () => logoutStudent(false));
     const mobileLogoutBtn = document.getElementById('qs-mobile-logout-btn');
     if (mobileLogoutBtn) mobileLogoutBtn.addEventListener('click', () => logoutStudent(false));
+
+    document.addEventListener('click', (e) => {
+      const link = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!link) return;
+      const href = link.getAttribute('href') || '';
+      if (/^mailto:/i.test(href)) {
+        trackEvent('contact_click', { method: 'email', target: href.replace(/^mailto:/i, '') });
+      } else if (/^tel:/i.test(href)) {
+        trackEvent('contact_click', { method: 'phone', target: href.replace(/^tel:/i, '') });
+      } else if (/wa\.me|whatsapp\.com/i.test(href)) {
+        trackEvent('whatsapp_click', { target: href });
+      }
+    });
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeConfirmModal();
@@ -315,5 +337,6 @@
     logoutStudent,
     registerLocalStudentRecord,
     syncStudentCloudProgress,
+    trackEvent,
   };
 }());

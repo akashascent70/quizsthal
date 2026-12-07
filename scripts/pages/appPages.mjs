@@ -1,12 +1,26 @@
-export function getAppPages() {
+import { buildPageSchema } from '../templates/seo.mjs';
+
+export function getAppPages(siteUrl = 'https://quizsthal.pages.dev') {
   return [
     {
       relPath: 'quiz/index.html',
       rootPrefix: '../',
-      title: 'Student Quiz Portal — IT Skills, Soft Skills, Tailoring & Mock Tests | QuizSthal',
-      description: 'Attempt free bilingual online quizzes on QuizSthal with question palette, countdown timer, mark for review, auto-resume, server-side scoring, and certificates.',
+      title: 'Student Quiz Portal — Computer Mock Tests & Skill Assessments | QuizSthal',
+      description:
+        'Attempt free bilingual online quizzes on QuizSthal (Quiz Sthal) with question palette, countdown timer, mark for review, auto-resume, server-side scoring, and certificates.',
       activeNav: 'quiz',
       extraScripts: ['assets/js/quizsthal-questions-it.js', 'assets/js/quizsthal-certificate.js', 'assets/js/quizsthal-quiz.js'],
+      jsonLd: buildPageSchema({
+        siteUrl,
+        relPath: 'quiz/index.html',
+        title: 'Student Quiz Portal — Computer Mock Tests & Skill Assessments | QuizSthal',
+        description:
+          'Online practice quizzes, computer fundamentals mock tests, and course final assessments on QuizSthal (Quiz Sthal).',
+        breadcrumbs: [
+          { name: 'QuizSthal', path: '' },
+          { name: 'Student Quiz', path: 'quiz/' },
+        ],
+      }),
       contentHtml: `
     <div id="quiz-view-catalog" class="space-y-6">
       <div id="quiz-resume-banner" class="hidden rounded-2xl bg-amber-50 border-2 border-amber-300 p-5 flex flex-wrap items-center justify-between gap-4">
@@ -334,8 +348,19 @@ export function getAppPages() {
       relPath: 'verify/index.html',
       rootPrefix: '../',
       title: 'Public Certificate Verification | QuizSthal',
-      description: 'Verify any QuizSthal Course Completion Certificate publicly using its unique Certificate Number (e.g. QS-2026-000101) or QR code.',
+      description:
+        'Verify any QuizSthal (Quiz Sthal) Course Completion Certificate publicly using its unique Certificate Number (e.g. QS-2026-000101) or QR code.',
       extraScripts: ['assets/js/quizsthal-verify.js'],
+      jsonLd: buildPageSchema({
+        siteUrl,
+        relPath: 'verify/index.html',
+        title: 'Public Certificate Verification | QuizSthal',
+        description: 'Official public certificate verification registry for QuizSthal.',
+        breadcrumbs: [
+          { name: 'QuizSthal', path: '' },
+          { name: 'Verify Certificate', path: 'verify/' },
+        ],
+      }),
       contentHtml: `
     <div class="max-w-2xl mx-auto space-y-6">
       <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-4">
